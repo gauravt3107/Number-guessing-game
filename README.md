@@ -6,13 +6,17 @@ The game gives "higher" or "lower" hints until someone guesses correctly.
 
 ## Features
 - Secret numbers must be between 1 and 100 (invalid input is rejected)
-- Secret numbers are hidden from the screen after entry
+- Secret numbers are pushed off the screen after entry (50 blank lines)
 - Unlimited guesses, turns alternate automatically
 - Game ends when a player guesses the other's number
 
 ## How to run
+```
 gcc guessing_game.c -o guessing_game
 ./guessing_game
+```
+
+On Windows, run `.\guessing_game.exe` instead of `./guessing_game`.
 
 ## Concepts used
 Loops, conditionals, input validation, turn-based logic
